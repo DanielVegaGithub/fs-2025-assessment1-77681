@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "fs-2025-assessment-1-77681.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\Users\\daniv\\source\\repos\\DublinBikes\\DublinBikes.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+@fs_2025_assessment_1_77681_HostAddress = http://localhost:5062
+
+GET {{fs_2025_assessment_1_77681_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
